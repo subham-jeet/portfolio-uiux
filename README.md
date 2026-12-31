@@ -15,12 +15,16 @@ A personal UI/UX and Product Design portfolio built with semantic HTML, modern C
 
 - **Odisha Coastal Visual System:** Dual themes (**Deep Tide** dusk default & **Morning Shore** daylight), subtle film grain, translucent ocean canvas animation, and restrained Konark-inspired geometric linework.
 - **Editorial Motion & Micro-Interactions:** Horizon-clip preloader (once per session, skippable, reduced-motion safe), masked roll navigation links, scroll-scrubbed quote reveal, scroll-drawn experience timeline, floating quick-nav pill, magnetic buttons, gentle 3D card tilt with pointer-follow glow, and desktop context cursor.
-- **Interactive Experience Section:** Full-time and internship progression at SequSpace Technology Private Limited with interactive responsibility pillar tabs (confidentiality-safe; no internal product names, screenshots, or proprietary metrics).
+- **Chronological Journey Timeline (Past → Present → Next):** Scroll-drawn vertical timeline following education, early projects (*Doctor Searching System*), engineering internship (*East Coast Railway*), independent builds & Google UX Design Certificate, *SequSpace* UI/UX internship, current full-time role (with interactive responsibility pillar tabs; confidentiality-safe), and future product design vision.
 - **Selected Work & Case Study Drawer:**
   - *Multi-Platform Product Design* (process overview)
   - *Reusable Component System* (interactive button state token preview)
   - *Punjabi Hub* (7-screen auto-looping smartphone prototype featuring mood-based + regional cuisine discovery, supplied brand palette, and hypothesis-framed UX study)
-- **Developer Roots Sub-Section:** Earlier software and web projects (*Complaint Management System*, *FitFlex*, *Doctor Searching System*, *Gadget DekhloJi*).
+- **I Built With Code (Clickable GitHub Links):**
+  - [Complaint Management System](https://github.com/subham-jeet/ECOR-CMS) *(East Coast Railway, 2024)*
+  - [FitFlex](https://github.com/subham-jeet/Fitness_FitFlex) *(Web Project, 2024)*
+  - [Doctor Searching System](https://github.com/subham-jeet/Doctor-Searching-System) *(OCAC Training, 2023)*
+  - [Gadget DekhloJi](https://github.com/subham-jeet/GadgetDekhloJi-Octanet) *(Frontend UI, 2024)*
 - **Responsive & Accessible:** Mobile-first layouts, keyboard-accessible case study drawer, focus-visible outlines, skip link, and `prefers-reduced-motion` support.
 
 ## Project Structure
