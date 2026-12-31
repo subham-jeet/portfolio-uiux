@@ -2853,3 +2853,84 @@ i.nveg::after { background: var(--ph-red); }
     transform: scaleY(1) !important;
   }
 }
+
+/* =========================================================================
+   v4 Enhancements: Chronological Journey & Clickable Code Cards
+   ========================================================================= */
+
+.journey-timeline {
+  gap: 34px;
+}
+.journey-org {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--sea);
+  margin: -2px 0 8px;
+}
+.journey-copy {
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+  max-width: 66ch;
+}
+.journey-copy em {
+  color: var(--ink);
+  font-style: italic;
+}
+.role-pill-now {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  background: var(--saffron-soft);
+  border: 1px solid rgba(249, 115, 22, 0.45);
+  color: var(--saffron);
+}
+.journey-future {
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--saffron-soft), transparent 72%);
+  border: 1px dashed rgba(249, 115, 22, 0.36);
+}
+.journey-future::before {
+  left: -30px;
+}
+
+/* Clickable "I Built With Code" cards */
+.dev-card-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+.dev-card-link:focus-visible {
+  outline: 2px solid var(--saffron);
+  outline-offset: 4px;
+}
+.dev-repo-cta {
+  margin-top: auto;
+  padding-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sand);
+  transition: color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.dev-repo-cta span {
+  display: inline-block;
+  transition: transform 0.25s var(--ease);
+}
+.dev-card-link:hover .dev-repo-cta {
+  color: var(--saffron);
+}
+.dev-card-link:hover .dev-repo-cta span {
+  transform: translate(3px, -3px);
+}
