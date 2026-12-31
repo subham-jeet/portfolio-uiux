@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -43,7 +43,7 @@
 
     <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
       <a href="#about" data-roll>About</a>
-      <a href="#experience" data-roll>Experience</a>
+      <a href="#experience" data-roll>Journey</a>
       <a href="#work" data-roll>Work</a>
       <a href="#process" data-roll>Process</a>
       <a href="#skills" data-roll>Skills</a>
@@ -190,38 +190,103 @@
 
     <div class="horizon-rule" aria-hidden="true"></div>
 
-    <!-- ============ 3. EXPERIENCE ============ -->
+    <!-- ============ 3. EXPERIENCE & CHRONOLOGICAL JOURNEY ============ -->
     <section class="section section-alt" id="experience">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow reveal">02 — Experience</p>
-          <h2 class="reveal">A journey of steady <em>ownership</em> and craft.</h2>
+          <p class="eyebrow reveal">02 — Journey &amp; Experience</p>
+          <h2 class="reveal">From first lines of code to <em>product</em> ownership.</h2>
           <p class="section-sub reveal">
-            From early software internships to leading day-to-day UI/UX direction, design systems, and mentoring inside a product team.
+            A chronological story from past to present—how curiosity in engineering grew into leading end-to-end UI/UX design and design systems.
           </p>
         </header>
 
         <div class="experience-layout">
-          <!-- Featured Current Company -->
-          <article class="exp-card exp-card-featured reveal">
+          <div class="journey-card exp-card exp-card-featured reveal">
             <div class="exp-header">
               <div>
-                <h3 class="exp-company">SequSpace Technology Private Limited</h3>
-                <p class="exp-location">Bhubaneswar, Odisha, India · On-site</p>
+                <h3 class="exp-company">My Journey · Past → Present → Next</h3>
+                <p class="exp-location">Bhubaneswar, Odisha · Engineering Roots to UI/UX Leadership</p>
               </div>
-              <span class="exp-badge">Current Role</span>
+              <span class="exp-badge">Chronological</span>
             </div>
 
-            <div class="progression" id="journey-timeline">
-              <div class="timeline-track" aria-hidden="true"><span class="timeline-fill"></span></div>
-              <!-- Full-time -->
-              <div class="role-block current t-item active">
+            <ol class="progression journey-timeline" id="journey-timeline">
+              <li class="timeline-track" aria-hidden="true"><span class="timeline-fill"></span></li>
+
+              <!-- 1. Past & Learning -->
+              <li class="role-block t-item journey-item">
                 <div class="role-top">
-                  <h4>UI/UX Designer · Full-time</h4>
+                  <h4>Foundation &amp; Early Learning</h4>
+                  <span class="role-date">2021 – 2025</span>
+                </div>
+                <p class="journey-org">B.Tech in Computer Science &amp; Engineering · C. V. Raman Global University</p>
+                <p class="journey-copy">
+                  Built a strong grounding in web fundamentals (HTML, CSS, JavaScript), databases, and software logic—laying the technical foundation behind how I think about interfaces today.
+                </p>
+              </li>
+
+              <!-- 2. First Major Project -->
+              <li class="role-block t-item journey-item">
+                <div class="role-top">
+                  <h4>First Major Project · Doctor Searching System</h4>
+                  <span class="role-date">June 2023 – July 2023</span>
+                </div>
+                <p class="journey-org">OCAC Training Center · Bhubaneswar</p>
+                <p class="journey-copy">
+                  Designed and developed a doctor-searching web application using HTML, CSS, JavaScript, Java Servlets, and Oracle Database—discovering how clarity directly helps people find information faster.
+                </p>
+              </li>
+
+              <!-- 3. Engineering Internship -->
+              <li class="role-block t-item journey-item">
+                <div class="role-top">
+                  <h4>Web Application Development Intern</h4>
+                  <span class="role-date">June 2024 – July 2024</span>
+                </div>
+                <p class="journey-org">East Coast Railway IT Department · Bhubaneswar</p>
+                <ul class="exp-bullets">
+                  <li>Developed an internal Complaint Management System for employee grievance handling.</li>
+                  <li>Contributed to application development, technical implementation, and problem solving.</li>
+                  <li>Experienced cross-functional coordination inside a large operational environment.</li>
+                </ul>
+              </li>
+
+              <!-- 4. Independent Builds & Transition into UX -->
+              <li class="role-block t-item journey-item">
+                <div class="role-top">
+                  <h4>Independent Projects &amp; Pivot to UI/UX</h4>
+                  <span class="role-date">Late 2024 – 2025</span>
+                </div>
+                <p class="journey-org">Self-Directed Builds · Google UX Design Certificate</p>
+                <p class="journey-copy">
+                  Shipped frontend projects including <em>FitFlex</em> and <em>Gadget DekhloJi</em>, earned the Google UX Design Certificate, and graduated B.Tech (CGPA: 7.5) with a deliberate shift from coding features to designing human-centered products.
+                </p>
+              </li>
+
+              <!-- 5. UI/UX Internship -->
+              <li class="role-block t-item journey-item">
+                <div class="role-top">
+                  <h4>UI/UX Design Intern</h4>
+                  <span class="role-date">April 2026 – September 2026</span>
+                </div>
+                <p class="journey-org">SequSpace Technology Private Limited · Bhubaneswar</p>
+                <ul class="exp-bullets">
+                  <li>Supported web and mobile interface design through wireframes, user flows, and Figma components.</li>
+                  <li>Developed UI layouts and interactive prototypes based on product requirements.</li>
+                  <li>Collaborated with developers and QA teams, iterating from tester and stakeholder feedback.</li>
+                </ul>
+              </li>
+
+              <!-- 6. Current Role -->
+              <li class="role-block current t-item journey-item">
+                <div class="role-top">
+                  <h4>UI/UX Designer · Full-time <span class="role-pill-now">Current</span></h4>
                   <span class="role-date">October 2026 – Present</span>
                 </div>
-                <p style="color: var(--ink-soft); font-size: 0.96rem;">
-                  Leading end-to-end design direction across multiple digital product experiences while coordinating a small design team and partnering closely with engineering, QA, and product leadership.
+                <p class="journey-org">SequSpace Technology Private Limited · On-site</p>
+                <p class="journey-copy">
+                  Leading end-to-end design direction across multiple web and mobile experiences while coordinating a small design team and partnering closely with engineering, QA, and product leadership.
                 </p>
 
                 <!-- Interactive Ownership Pillars -->
@@ -234,52 +299,24 @@
                 <div class="pillar-panel" id="pillar-panel" role="tabpanel">
                   <strong>Product Design Ownership:</strong> Lead end-to-end UI/UX design from user research and user flows to wireframes, high-fidelity Figma interfaces, interactive prototypes, and developer handoff. Own design direction and maintain consistency across multiple digital product experiences.
                 </div>
-              </div>
+              </li>
 
-              <!-- Internship -->
-              <div class="role-block t-item">
+              <!-- 7. Future Vision -->
+              <li class="role-block t-item journey-item journey-future">
                 <div class="role-top">
-                  <h4>UI/UX Design Intern</h4>
-                  <span class="role-date">April 2026 – September 2026</span>
+                  <h4>Future Vision · Product Design &amp; Leadership</h4>
+                  <span class="role-date">Next Chapter</span>
                 </div>
-                <ul class="exp-bullets">
-                  <li>Supported web and mobile interface design through wireframes, user flows, and Figma components.</li>
-                  <li>Developed UI layouts and interactive prototypes based on product requirements.</li>
-                  <li>Collaborated with developers and QA teams to improve usability and implementation quality.</li>
-                  <li>Incorporated feedback from testers and stakeholders into design iterations.</li>
-                </ul>
-              </div>
-            </div>
+                <p class="journey-copy">
+                  Deepening my craft as a Product Designer—combining research-driven decisions, scalable design systems, and thoughtful AI-assisted workflows to build calm, meaningful digital products. Long term, growing toward product strategy and leadership.
+                </p>
+              </li>
+            </ol>
 
             <p class="confidential-note">
               <span aria-hidden="true">◇</span>
               Due to employer confidentiality, internal product names, screenshots, and proprietary details are omitted.
             </p>
-          </article>
-
-          <!-- Earlier Experience -->
-          <div class="earlier-grid">
-            <article class="earlier-card reveal">
-              <span class="role-date">June 2024 – July 2024</span>
-              <h4>Web Application Development Intern</h4>
-              <p class="earlier-org">East Coast Railway IT Department · Bhubaneswar</p>
-              <ul class="exp-bullets">
-                <li>Developed a Complaint Management System for internal departmental use.</li>
-                <li>Contributed to application development and technical implementation.</li>
-                <li>Gained experience in cross-functional coordination and software problem-solving.</li>
-              </ul>
-            </article>
-
-            <article class="earlier-card reveal">
-              <span class="role-date">June 2023 – July 2023</span>
-              <h4>Doctor Searching System</h4>
-              <p class="earlier-org">OCAC Training Center · Bhubaneswar</p>
-              <ul class="exp-bullets">
-                <li>Designed and developed a doctor-searching web application focused on improving patient access to medical information.</li>
-                <li>Created user-facing interfaces using HTML, CSS, and JavaScript.</li>
-                <li>Used Java Servlets and Oracle Database for application functionality and medical data management.</li>
-              </ul>
-            </article>
           </div>
         </div>
       </div>
@@ -736,16 +773,16 @@
           </article>
         </div>
 
-        <!-- Sub-section: Developer Roots (early software & web projects) -->
+        <!-- Sub-section: Developer Roots (clickable GitHub repositories) -->
         <div class="dev-roots-wrap" id="dev-roots">
           <header class="dev-roots-head reveal">
-            <p class="eyebrow">03b — Developer Roots</p>
+            <p class="eyebrow">03b — I Built With Code</p>
             <h3>Before Figma, I built with <em>code</em>.</h3>
-            <p>Earlier academic and internship projects that shaped how I think about structure, states, and frontend feasibility.</p>
+            <p>Earlier academic and internship projects that shaped how I think about structure, states, and frontend feasibility. Click any project to view its GitHub repository.</p>
           </header>
 
           <div class="dev-grid">
-            <article class="dev-card reveal" data-tilt="5">
+            <a class="dev-card dev-card-link reveal" href="https://github.com/subham-jeet/ECOR-CMS" target="_blank" rel="noopener noreferrer" data-tilt="5" data-cursor="GitHub ↗" aria-label="View Complaint Management System repository on GitHub (opens in a new tab)">
               <div class="dev-media">
                 <img src="assets/dev/complaint-system.jpg" alt="Illustration of a complaint tracking interface on a monitor" width="720" height="720" loading="lazy" decoding="async">
               </div>
@@ -753,21 +790,23 @@
                 <span class="dev-meta">East Coast Railway · 2024</span>
                 <h4>Complaint Management System</h4>
                 <p>A web system for employee grievance handling, built during my IT department internship.</p>
+                <span class="dev-repo-cta">View on GitHub <span aria-hidden="true">↗</span></span>
               </div>
-            </article>
+            </a>
 
-            <article class="dev-card reveal" data-tilt="5">
+            <a class="dev-card dev-card-link reveal" href="https://github.com/subham-jeet/Fitness_FitFlex" target="_blank" rel="noopener noreferrer" data-tilt="5" data-cursor="GitHub ↗" aria-label="View FitFlex repository on GitHub (opens in a new tab)">
               <div class="dev-media">
                 <img src="assets/dev/fitflex.jpg" alt="Illustration of a laptop showing a fitness dashboard with workout gear" width="720" height="720" loading="lazy" decoding="async">
               </div>
               <div class="dev-body">
-                <span class="dev-meta">Web Project</span>
+                <span class="dev-meta">Web Project · 2024</span>
                 <h4>FitFlex</h4>
-                <p>A fitness tracking platform with personalized goals and structured workout plans.</p>
+                <p>A fitness tracking platform with personalized goals, workout tracking, and progress monitoring.</p>
+                <span class="dev-repo-cta">View on GitHub <span aria-hidden="true">↗</span></span>
               </div>
-            </article>
+            </a>
 
-            <article class="dev-card reveal" data-tilt="5">
+            <a class="dev-card dev-card-link reveal" href="https://github.com/subham-jeet/Doctor-Searching-System" target="_blank" rel="noopener noreferrer" data-tilt="5" data-cursor="GitHub ↗" aria-label="View Doctor Searching System repository on GitHub (opens in a new tab)">
               <div class="dev-media">
                 <img src="assets/dev/doctor-search.jpg" alt="Illustration of a doctor search interface on a computer screen" width="720" height="720" loading="lazy" decoding="async">
               </div>
@@ -775,19 +814,21 @@
                 <span class="dev-meta">OCAC Training · 2023</span>
                 <h4>Doctor Searching System</h4>
                 <p>Simplifies finding healthcare professionals using HTML, CSS, JS, Java Servlets, and Oracle DB.</p>
+                <span class="dev-repo-cta">View on GitHub <span aria-hidden="true">↗</span></span>
               </div>
-            </article>
+            </a>
 
-            <article class="dev-card reveal" data-tilt="5">
+            <a class="dev-card dev-card-link reveal" href="https://github.com/subham-jeet/GadgetDekhloJi-Octanet" target="_blank" rel="noopener noreferrer" data-tilt="5" data-cursor="GitHub ↗" aria-label="View Gadget DekhloJi repository on GitHub (opens in a new tab)">
               <div class="dev-media">
                 <img src="assets/dev/gadget-dekhloji.jpg" alt="Illustration of a laptop showing an electronics store with smartphones" width="720" height="720" loading="lazy" decoding="async">
               </div>
               <div class="dev-body">
-                <span class="dev-meta">Frontend UI</span>
+                <span class="dev-meta">Frontend UI · 2024</span>
                 <h4>Gadget DekhloJi</h4>
                 <p>An electronic device information webpage focused on clear interfaces and interactivity.</p>
+                <span class="dev-repo-cta">View on GitHub <span aria-hidden="true">↗</span></span>
               </div>
-            </article>
+            </a>
           </div>
         </div>
 
@@ -958,7 +999,7 @@
   <!-- ============ FLOATING QUICK NAV PILL ============ -->
   <nav class="quick-nav" id="quick-nav" aria-label="Quick section navigation" aria-hidden="true">
     <a href="#about">About</a>
-    <a href="#experience">Experience</a>
+    <a href="#experience">Journey</a>
     <a href="#work">Work</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
