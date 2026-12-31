@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="tide">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subham Kumar Senapati — UI/UX Designer &amp; Product Designer</title>
+  <meta name="description" content="UI/UX Designer and Product Designer based in Bhubaneswar, Odisha. Designing clear, scalable web and mobile experiences from user flows to design systems and developer handoff.">
+  <meta name="theme-color" content="#07131e">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307131e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='600' text-anchor='middle' fill='%23d8b27c'%3ES%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="tide-progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ HORIZON-CLIP PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-brand">Subham<span>.</span></div>
+      <div class="preloader-bottom">
+        <span class="preloader-coord">19.81° N · 85.83° E · Odisha Coast</span>
+        <div class="preloader-right">
+          <span class="preloader-count" id="preloader-count">000</span>
+          <button type="button" class="preloader-skip" id="preloader-skip">Skip</button>
+        </div>
+      </div>
+      <div class="preloader-track"><span id="preloader-bar"></span></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="Subham Kumar Senapati, back to top">
+      Subham<span class="brand-dot">.</span>
+      <span class="brand-sub">Bhubaneswar · Odisha</span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#about" data-roll>About</a>
+      <a href="#experience" data-roll>Experience</a>
+      <a href="#work" data-roll>Work</a>
+      <a href="#process" data-roll>Process</a>
+      <a href="#skills" data-roll>Skills</a>
+      <a href="assets/resume/Subham_Kumar_Senapati_Resume.pdf" download="Subham_Kumar_Senapati_Resume.pdf" target="_blank" rel="noopener noreferrer" data-roll>Resume</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+
+    <div class="header-controls">
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between Deep Tide and Morning Shore themes">
+        <span class="theme-dot" aria-hidden="true"></span>
+        <span id="theme-label">Shore</span>
+      </button>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="top">
+      <img class="hero-photo" src="assets/coast-horizon.jpg" alt="" aria-hidden="true" width="1600" height="1067" decoding="async" fetchpriority="high">
+      <canvas class="coast-canvas" id="coast-canvas" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <!-- Subtle geometric temple-sun halo inspired by Odisha heritage -->
+      <svg class="konark-halo" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <circle cx="200" cy="200" r="184" stroke="currentColor" stroke-width="0.7" stroke-dasharray="3 6"/>
+        <circle cx="200" cy="200" r="144" stroke="currentColor" stroke-width="0.75"/>
+        <circle cx="200" cy="200" r="88" stroke="currentColor" stroke-width="0.6"/>
+        <g stroke="currentColor" stroke-width="0.6">
+          <line x1="200" y1="16" x2="200" y2="384"/>
+          <line x1="16" y1="200" x2="384" y2="200"/>
+          <line x1="70" y1="70" x2="330" y2="330"/>
+          <line x1="330" y1="70" x2="70" y2="330"/>
+        </g>
+        <circle cx="200" cy="200" r="22" stroke="currentColor" stroke-width="0.9"/>
+      </svg>
+
+      <div class="container hero-inner">
+        <p class="hero-meta hero-fade" style="--d:.04s">
+          <span class="coord">19.81° N, 85.83° E</span>
+          <span class="sep">·</span>
+          <span>Odisha, India</span>
+          <span class="sep">·</span>
+          <span>Shaped by the coast, driven by curiosity</span>
+        </p>
+
+        <h1 class="hero-name">
+          <span class="line"><span style="--d:.08s">Subham Kumar</span></span>
+          <span class="line"><span style="--d:.16s"><em>Senapati</em></span></span>
+        </h1>
+
+        <p class="hero-role hero-fade" style="--d:.22s">
+          UI/UX Designer · Product Design · Design Systems
+        </p>
+
+        <p class="hero-intro hero-fade" style="--d:.28s">
+          I design thoughtful web and mobile products—moving from real user problems and structured flows to scalable Figma systems and smooth developer handoff.
+        </p>
+
+        <p class="hero-philosophy hero-fade" style="--d:.34s">
+          “Good design feels like a calm horizon: clear structure underneath, effortless on the surface.”
+        </p>
+
+        <div class="hero-actions hero-fade" style="--d:.38s">
+          <a class="btn btn-primary" href="#work">View Selected Work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="assets/resume/Subham_Kumar_Senapati_Resume.pdf" download="Subham_Kumar_Senapati_Resume.pdf" target="_blank" rel="noopener noreferrer" data-cursor="PDF">Download Resume <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="container hero-footer-strip hero-fade" style="--d:.44s">
+        <a class="scroll-cue" href="#about">
+          <span class="scroll-line" aria-hidden="true"></span>
+          <span>Scroll to explore</span>
+        </a>
+        <span>Currently at SequSpace Technology · Bhubaneswar</span>
+      </div>
+    </section>
+
+    <div class="horizon-rule" aria-hidden="true"></div>
+
+    <!-- ============ 2. ABOUT ============ -->
+    <section class="section" id="about">
+      <img class="section-photo-bg section-photo-konark" src="assets/konark-stone.jpg" alt="" aria-hidden="true" width="1400" height="933" loading="lazy" decoding="async">
+      <div class="container about-grid">
+        <div class="portrait-wrap reveal">
+          <figure class="portrait-frame">
+            <img src="assets/subham-portrait.jpg" alt="Portrait of Subham Kumar Senapati smiling, wearing glasses and a navy blazer" width="960" height="1200" loading="lazy" decoding="async">
+            <figcaption class="portrait-caption">
+              <span>Subham K. Senapati</span>
+              <span>Odisha · IN</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="about-story">
+          <p class="eyebrow reveal">01 — About</p>
+          <h2 class="reveal">From writing code to shaping <em>meaningful</em> experiences.</h2>
+
+          <p class="lead-quote reveal">
+            Growing up near the Odisha coast teaches you to appreciate quiet clarity—where sand, tide, and light know exactly where to sit. That same instinct guides how I approach digital products.
+          </p>
+
+          <p class="reveal">
+            I started my journey in Computer Science &amp; Engineering in Bhubaneswar, building web applications with HTML, CSS, JavaScript, and Java. Along the way, I realized the part I cared about most wasn't just making features work—it was understanding the people using them and turning confusing workflows into something intuitive.
+          </p>
+          <p class="reveal">
+            That curiosity led me into UI/UX and product design. Today, at SequSpace Technology Private Limited, I lead end-to-end design across web and mobile experiences—balancing user research, interactive prototyping, reusable component systems, and hands-on collaboration with frontend developers and QA teams.
+          </p>
+          <p class="reveal">
+            My engineering background keeps my design decisions grounded in reality, while continuous learning keeps me curious about where product design, systems thinking, and AI-assisted workflows are heading next.
+          </p>
+
+          <div class="credentials-grid reveal">
+            <div>
+              <p class="cred-label">Education</p>
+              <div class="cred-item">
+                <strong>B.Tech — Computer Science &amp; Engineering</strong>
+                <span>C. V. Raman Global University, Bhubaneswar</span>
+                <span>2021 – 2025 · CGPA: 7.5</span>
+              </div>
+              <div class="cred-item">
+                <strong>Higher Secondary — CBSE</strong>
+                <span>Narayana High School · 73%</span>
+              </div>
+            </div>
+
+            <div>
+              <p class="cred-label">Certifications</p>
+              <ul class="cert-list">
+                <li>Google UX Design Certificate</li>
+                <li>Cisco Computer Networking Academy (CCNA)</li>
+                <li>Ethical Hacking for Beginners</li>
+                <li>Advanced Java — OCAC Training Center</li>
+                <li>Web Application Development — East Coast Railway</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="horizon-rule" aria-hidden="true"></div>
+
+    <!-- ============ 3. EXPERIENCE ============ -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">02 — Experience</p>
+          <h2 class="reveal">A journey of steady <em>ownership</em> and craft.</h2>
+          <p class="section-sub reveal">
+            From early software internships to leading day-to-day UI/UX direction, design systems, and mentoring inside a product team.
+          </p>
+        </header>
+
+        <div class="experience-layout">
+          <!-- Featured Current Company -->
+          <article class="exp-card exp-card-featured reveal">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-company">SequSpace Technology Private Limited</h3>
+                <p class="exp-location">Bhubaneswar, Odisha, India · On-site</p>
+              </div>
+              <span class="exp-badge">Current Role</span>
+            </div>
+
+            <div class="progression" id="journey-timeline">
+              <div class="timeline-track" aria-hidden="true"><span class="timeline-fill"></span></div>
+              <!-- Full-time -->
+              <div class="role-block current t-item active">
+                <div class="role-top">
+                  <h4>UI/UX Designer · Full-time</h4>
+                  <span class="role-date">October 2026 – Present</span>
+                </div>
+                <p style="color: var(--ink-soft); font-size: 0.96rem;">
+                  Leading end-to-end design direction across multiple digital product experiences while coordinating a small design team and partnering closely with engineering, QA, and product leadership.
+                </p>
+
+                <!-- Interactive Ownership Pillars -->
+                <div class="pillars-tabs" role="tablist" aria-label="Core responsibility areas">
+                  <button type="button" class="pillar-btn active" role="tab" aria-selected="true" data-pillar="ux">End-to-End UX</button>
+                  <button type="button" class="pillar-btn" role="tab" aria-selected="false" data-pillar="systems">Design Systems</button>
+                  <button type="button" class="pillar-btn" role="tab" aria-selected="false" data-pillar="leadership">Mentoring &amp; Reviews</button>
+                  <button type="button" class="pillar-btn" role="tab" aria-selected="false" data-pillar="collab">Dev, QA &amp; Hiring</button>
+                </div>
+                <div class="pillar-panel" id="pillar-panel" role="tabpanel">
+                  <strong>Product Design Ownership:</strong> Lead end-to-end UI/UX design from user research and user flows to wireframes, high-fidelity Figma interfaces, interactive prototypes, and developer handoff. Own design direction and maintain consistency across multiple digital product experiences.
+                </div>
+              </div>
+
+              <!-- Internship -->
+              <div class="role-block t-item">
+                <div class="role-top">
+                  <h4>UI/UX Design Intern</h4>
+                  <span class="role-date">April 2026 – September 2026</span>
+                </div>
+                <ul class="exp-bullets">
+                  <li>Supported web and mobile interface design through wireframes, user flows, and Figma components.</li>
+                  <li>Developed UI layouts and interactive prototypes based on product requirements.</li>
+                  <li>Collaborated with developers and QA teams to improve usability and implementation quality.</li>
+                  <li>Incorporated feedback from testers and stakeholders into design iterations.</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="confidential-note">
+              <span aria-hidden="true">◇</span>
+              Due to employer confidentiality, internal product names, screenshots, and proprietary details are omitted.
+            </p>
+          </article>
+
+          <!-- Earlier Experience -->
+          <div class="earlier-grid">
+            <article class="earlier-card reveal">
+              <span class="role-date">June 2024 – July 2024</span>
+              <h4>Web Application Development Intern</h4>
+              <p class="earlier-org">East Coast Railway IT Department · Bhubaneswar</p>
+              <ul class="exp-bullets">
+                <li>Developed a Complaint Management System for internal departmental use.</li>
+                <li>Contributed to application development and technical implementation.</li>
+                <li>Gained experience in cross-functional coordination and software problem-solving.</li>
+              </ul>
+            </article>
+
+            <article class="earlier-card reveal">
+              <span class="role-date">June 2023 – July 2023</span>
+              <h4>Doctor Searching System</h4>
+              <p class="earlier-org">OCAC Training Center · Bhubaneswar</p>
+              <ul class="exp-bullets">
+                <li>Designed and developed a doctor-searching web application focused on improving patient access to medical information.</li>
+                <li>Created user-facing interfaces using HTML, CSS, and JavaScript.</li>
+                <li>Used Java Servlets and Oracle Database for application functionality and medical data management.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="horizon-rule" aria-hidden="true"></div>
+
+    <!-- ============ 4. SELECTED WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">03 — Selected Work</p>
+          <h2 class="reveal">Focused work, built to <em>scale</em>.</h2>
+          <p class="section-sub reveal">
+            Quality and honest storytelling over crowded thumbnails. Company work is presented safely at a process level; personal concepts are marked transparently while in progress.
+          </p>
+        </header>
+
+        <div class="work-list">
+          <!-- Work 1: Confidentiality-safe Multi-Platform Product Design -->
+          <article class="work-band reveal" data-cursor="Read Case" data-tilt="2.5">
+            <div class="work-visual">
+              <img class="work-visual-photo" src="assets/konark-stone.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span class="work-tag">Process Overview · Confidential</span>
+              <div class="preview-flows" aria-hidden="true">
+                <div class="flow-node"><span>01 · User Research &amp; Flows</span><span>Discovery</span></div>
+                <div class="flow-connector"></div>
+                <div class="flow-node highlight"><span>02 · Wireframes &amp; Prototypes</span><span>Figma</span></div>
+                <div class="flow-connector"></div>
+                <div class="flow-node"><span>03 · High-Fidelity UI &amp; States</span><span>Web · Mobile</span></div>
+                <div class="flow-connector"></div>
+                <div class="flow-node"><span>04 · Specs, Handoff &amp; QA Review</span><span>Ship</span></div>
+              </div>
+            </div>
+            <div class="work-copy">
+              <p class="work-kicker">SequSpace · Web &amp; Mobile</p>
+              <h3>Multi-Platform Product Design</h3>
+              <p>
+                End-to-end UI/UX design ownership across web and mobile product experiences—from early requirement analysis and user flows to interactive Figma prototypes and QA-aligned implementation.
+              </p>
+              <ul class="work-chips" aria-label="Focus areas">
+                <li>User Flows</li>
+                <li>Wireframing</li>
+                <li>Interactive Prototyping</li>
+                <li>Developer Handoff</li>
+              </ul>
+              <div>
+                <button type="button" class="btn btn-ghost btn-small" data-open-case="multi-platform">
+                  Read Case Overview <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Work 2: Interactive Design System Preview -->
+          <article class="work-band reverse reveal" data-cursor="Explore" data-tilt="2.5">
+            <div class="work-visual">
+              <img class="work-visual-photo" src="assets/golden-sand.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span class="work-tag">Interactive Token Preview</span>
+              <div class="ds-preview" aria-label="Interactive component state preview">
+                <div class="ds-row-head">
+                  <span>TOKENS · TYPOGRAPHY · STATES</span>
+                  <span>AUTO LAYOUT</span>
+                </div>
+                <div class="ds-swatches" aria-hidden="true">
+                  <div class="swatch" style="background: #0b1c2c;"></div>
+                  <div class="swatch" style="background: #67a7c2;"></div>
+                  <div class="swatch" style="background: #d8b27c;"></div>
+                  <div class="swatch" style="background: #f4e9d6;"></div>
+                </div>
+                <div class="ds-states" role="group" aria-label="Preview button state">
+                  <button type="button" class="ds-state-btn active" data-ds-state="default">Default</button>
+                  <button type="button" class="ds-state-btn" data-ds-state="hover">Hover</button>
+                  <button type="button" class="ds-state-btn" data-ds-state="focus">Focus</button>
+                  <button type="button" class="ds-state-btn" data-ds-state="disabled">Disabled</button>
+                </div>
+                <div class="ds-demo-output">
+                  <span>Primary Action</span>
+                  <span class="ds-demo-pill" id="ds-demo-pill" data-state="default">Continue</span>
+                </div>
+              </div>
+            </div>
+            <div class="work-copy">
+              <p class="work-kicker">SequSpace · Design Systems</p>
+              <h3>Reusable Component System</h3>
+              <p>
+                Structured and maintained a shared design system covering typography, color tokens, Auto Layout components, variants, and interface states—enabling faster iteration and consistent experiences across teams.
+              </p>
+              <ul class="work-chips" aria-label="Focus areas">
+                <li>Design Tokens</li>
+                <li>Components &amp; Variants</li>
+                <li>Auto Layout</li>
+                <li>Documentation</li>
+              </ul>
+              <div>
+                <button type="button" class="btn btn-ghost btn-small" data-open-case="design-system">
+                  Read System Overview <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Work 3: Punjabi Hub — Interactive Auto-Looping Mobile App Showcase -->
+          <article class="work-band ph-showcase reveal" id="punjabi-hub" data-cursor="Interactive">
+            <div class="ph-stage">
+              <img class="work-visual-photo" src="assets/golden-sand.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span class="work-tag status-wip">Concept · Auto-Looping Prototype</span>
+
+              <div class="ph-device-wrap">
+                <div class="ph-phone" id="ph-phone" aria-label="Punjabi Hub interactive mobile app prototype">
+                  <div class="ph-side-btn ph-btn-vol-up" aria-hidden="true"></div>
+                  <div class="ph-side-btn ph-btn-vol-dn" aria-hidden="true"></div>
+                  <div class="ph-side-btn ph-btn-power" aria-hidden="true"></div>
+                  <div class="ph-bezel">
+                    <div class="ph-status-bar" aria-hidden="true">
+                      <span>9:41</span>
+                      <span class="ph-island"><span class="ph-cam"></span></span>
+                      <span class="ph-status-icons">
+                        <span class="ph-sig"><i></i><i></i><i></i></span>
+                        <span class="ph-bat"><span></span></span>
+                      </span>
+                    </div>
+
+                    <div class="ph-screen-track">
+                      <!-- Screen 1: Home & Discovery -->
+                      <div class="ph-screen is-active" data-ph-screen="0" aria-hidden="false">
+                        <div class="ph-app-head">
+                          <div class="ph-wordmark" aria-label="Punjabi Hub">
+                            <span class="ph-wm-p">
+                              <svg class="ph-turban" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+                                <path d="M5 18C3 11 9 4 19 4C27 4 32 8 31 15C26 11 13 11 5 18Z" fill="#F97316"/>
+                                <path d="M7 15C13 9 23 8 30 13C24 6 13 6 7 15Z" fill="#C2410C"/>
+                                <path d="M12 10C16 4 24 4 28 9" stroke="#FDBA74" stroke-width="1.3" stroke-linecap="round"/>
+                                <circle cx="22" cy="7" r="2.5" fill="#FDBA74"/>
+                              </svg>
+                              P</span><span class="ph-wm-o">unjab</span><span class="ph-wm-g">i</span>
+                            <span class="ph-wm-gap"></span>
+                            <span class="ph-wm-h">H<svg class="ph-stache" viewBox="0 0 36 12" fill="none" aria-hidden="true">
+                                <path d="M18 6C15 1.5 9 1.5 4 5.5C2.5 6.8 1.2 6.8 1 5.2C1 8.5 5 10.6 10.5 9.2C14.2 8.2 16.5 6.9 18 6ZM18 6C21 1.5 27 1.5 32 5.5C33.5 6.8 34.8 6.8 35 5.2C35 8.5 31 10.6 25.5 9.2C21.8 8.2 19.5 6.9 18 6Z" fill="#1A1714"/>
+                              </svg></span><span class="ph-wm-r">ub</span>
+                          </div>
+                          <span class="ph-loc-pill">● Bhubaneswar</span>
+                        </div>
+                        <div class="ph-search">⌕ Search dish, cuisine, or mood…</div>
+                        <p class="ph-sec-label">How do you feel like eating?</p>
+                        <div class="ph-chip-row">
+                          <span class="ph-mood-chip active">Comforting</span>
+                          <span class="ph-mood-chip">Spicy</span>
+                          <span class="ph-mood-chip">Light</span>
+                          <span class="ph-mood-chip">Festive</span>
+                        </div>
+                        <div class="ph-hero-card">
+                          <img src="assets/punjabi-hub/butter-chicken.jpg" alt="Creamy Punjabi butter chicken curry" loading="lazy">
+                          <div class="ph-hero-grad">
+                            <span class="ph-badge-orange">Signature · Comfort</span>
+                            <strong>Butter Chicken &amp; Butter Naan</strong>
+                            <small>Pind Rasoi · 1.4 km</small>
+                          </div>
+                        </div>
+                        <div class="ph-mini-pair">
+                          <div class="ph-mini-dish">
+                            <img src="assets/punjabi-hub/masala-dosa.jpg" alt="South Indian masala dosa" loading="lazy">
+                            <span>Masala Dosa</span>
+                          </div>
+                          <div class="ph-mini-dish">
+                            <img src="assets/punjabi-hub/paneer-tikka.jpg" alt="Grilled paneer tikka" loading="lazy">
+                            <span>Paneer Tikka</span>
+                          </div>
+                        </div>
+                        <div class="ph-bottom-nav" aria-hidden="true">
+                          <span class="on">⌂ Discover</span><span>◈ Cuisines</span><span>◎ Moods</span><span>□ Cart</span>
+                        </div>
+                      </div>
+
+                      <!-- Screen 2: Cuisine Selection -->
+                      <div class="ph-screen" data-ph-screen="1" aria-hidden="true">
+                        <div class="ph-sub-head">
+                          <span class="ph-kicker-red">Browse by Region</span>
+                          <h4>Indian Cuisines</h4>
+                        </div>
+                        <div class="ph-cuisine-grid">
+                          <div class="ph-cuisine-card featured">
+                            <img src="assets/punjabi-hub/butter-chicken.jpg" alt="Punjabi cuisine" loading="lazy">
+                            <div><strong>Punjabi</strong><small>Curries · Kulchas · Lassi</small></div>
+                          </div>
+                          <div class="ph-cuisine-card">
+                            <img src="assets/punjabi-hub/naan-kulcha.jpg" alt="North Indian cuisine" loading="lazy">
+                            <div><strong>North Indian</strong><small>Tandoor · Breads</small></div>
+                          </div>
+                          <div class="ph-cuisine-card">
+                            <img src="assets/punjabi-hub/masala-dosa.jpg" alt="South Indian cuisine" loading="lazy">
+                            <div><strong>South Indian</strong><small>Dosa · Idli · Sambar</small></div>
+                          </div>
+                          <div class="ph-cuisine-card">
+                            <img src="assets/punjabi-hub/pani-puri.jpg" alt="Western Indian cuisine" loading="lazy">
+                            <div><strong>Western</strong><small>Chaat · Snacks</small></div>
+                          </div>
+                          <div class="ph-cuisine-card wide">
+                            <img src="assets/punjabi-hub/indian-thali.jpg" alt="Countryside traditional thali" loading="lazy">
+                            <div><strong>Countryside / Traditional</strong><small>Slow-cooked homestyle thalis &amp; classics</small></div>
+                          </div>
+                        </div>
+                        <div class="ph-bottom-nav" aria-hidden="true">
+                          <span>⌂ Discover</span><span class="on">◈ Cuisines</span><span>◎ Moods</span><span>□ Cart</span>
+                        </div>
+                      </div>
+
+                      <!-- Screen 3: Mood-Based Discovery -->
+                      <div class="ph-screen" data-ph-screen="2" aria-hidden="true">
+                        <div class="ph-sub-head">
+                          <span class="ph-kicker-green">Differentiator Flow</span>
+                          <h4>Eat how you feel</h4>
+                          <p class="ph-sub-p">Pick a mood to filter dishes across regional kitchens.</p>
+                        </div>
+                        <div class="ph-mood-grid">
+                          <div class="ph-mood-tile active"><strong>Comforting</strong><small>Warm · Creamy</small></div>
+                          <div class="ph-mood-tile spicy"><strong>Spicy</strong><small>Bold · Smoky</small></div>
+                          <div class="ph-mood-tile light"><strong>Light</strong><small>Crisp · Fresh</small></div>
+                          <div class="ph-mood-tile festive"><strong>Festive</strong><small>Rich · Sharing</small></div>
+                          <div class="ph-mood-tile wide"><strong>Homestyle</strong><small>Simple dal, roti, and everyday regional plates</small></div>
+                        </div>
+                        <div class="ph-match-card">
+                          <img src="assets/punjabi-hub/indian-thali.jpg" alt="Comforting traditional thali" loading="lazy">
+                          <div>
+                            <span class="ph-veg-tag"><i class="veg"></i> Homestyle pick</span>
+                            <strong>Desi Ghee Thali</strong>
+                            <small>Dal · Sabzi · Roti · ₹220</small>
+                          </div>
+                        </div>
+                        <div class="ph-bottom-nav" aria-hidden="true">
+                          <span>⌂ Discover</span><span>◈ Cuisines</span><span class="on">◎ Moods</span><span>□ Cart</span>
+                        </div>
+                      </div>
+
+                      <!-- Screen 4: Categories & Menus -->
+                      <div class="ph-screen" data-ph-screen="3" aria-hidden="true">
+                        <div class="ph-sub-head">
+                          <span class="ph-kicker-red">Punjabi Menu</span>
+                          <h4>Categories &amp; Dishes</h4>
+                        </div>
+                        <div class="ph-chip-row">
+                          <span class="ph-mood-chip active">All</span>
+                          <span class="ph-mood-chip">Tandoor</span>
+                          <span class="ph-mood-chip">Curries</span>
+                          <span class="ph-mood-chip">Breads</span>
+                        </div>
+                        <div class="ph-menu-list">
+                          <div class="ph-menu-item">
+                            <img src="assets/punjabi-hub/butter-chicken.jpg" alt="Butter Chicken" loading="lazy">
+                            <div class="ph-menu-info">
+                              <span class="ph-diet"><i class="nveg"></i> Rich · Medium</span>
+                              <strong>Butter Chicken</strong>
+                              <small>₹260</small>
+                            </div>
+                            <span class="ph-add-btn">+</span>
+                          </div>
+                          <div class="ph-menu-item">
+                            <img src="assets/punjabi-hub/paneer-tikka.jpg" alt="Paneer Tikka" loading="lazy">
+                            <div class="ph-menu-info">
+                              <span class="ph-diet"><i class="veg"></i> Smoky · Spicy</span>
+                              <strong>Paneer Tikka</strong>
+                              <small>₹210</small>
+                            </div>
+                            <span class="ph-add-btn">+</span>
+                          </div>
+                          <div class="ph-menu-item">
+                            <img src="assets/punjabi-hub/naan-kulcha.jpg" alt="Amritsari Kulcha" loading="lazy">
+                            <div class="ph-menu-info">
+                              <span class="ph-diet"><i class="veg"></i> Crisp · Comfort</span>
+                              <strong>Amritsari Kulcha</strong>
+                              <small>₹140</small>
+                            </div>
+                            <span class="ph-add-btn">+</span>
+                          </div>
+                        </div>
+                        <div class="ph-bottom-nav" aria-hidden="true">
+                          <span>⌂ Discover</span><span class="on">◈ Cuisines</span><span>◎ Moods</span><span>□ Cart</span>
+                        </div>
+                      </div>
+
+                      <!-- Screen 5: Kitchen Listing -->
+                      <div class="ph-screen" data-ph-screen="4" aria-hidden="true">
+                        <div class="ph-sub-head">
+                          <span class="ph-kicker-green">Nearby Kitchens</span>
+                          <h4>Curated for Punjabi</h4>
+                        </div>
+                        <div class="ph-kitchen-list">
+                          <div class="ph-kitchen-card">
+                            <img src="assets/punjabi-hub/indian-thali.jpg" alt="Pind Rasoi kitchen spread" loading="lazy">
+                            <div class="ph-kitchen-body">
+                              <div class="ph-kitchen-top"><strong>Pind Rasoi</strong><span>1.4 km</span></div>
+                              <small>Punjabi · North Indian · 25 min</small>
+                              <div class="ph-k-tags"><span>Comforting</span><span>Homestyle</span></div>
+                            </div>
+                          </div>
+                          <div class="ph-kitchen-card">
+                            <img src="assets/punjabi-hub/naan-kulcha.jpg" alt="Amritsar Tandoor House" loading="lazy">
+                            <div class="ph-kitchen-body">
+                              <div class="ph-kitchen-top"><strong>Tandoor House</strong><span>1.9 km</span></div>
+                              <small>Kulcha · Tandoor · 30 min</small>
+                              <div class="ph-k-tags"><span>Spicy</span><span>Festive</span></div>
+                            </div>
+                          </div>
+                          <div class="ph-kitchen-card">
+                            <img src="assets/punjabi-hub/masala-dosa.jpg" alt="Dakshin Tiffin" loading="lazy">
+                            <div class="ph-kitchen-body">
+                              <div class="ph-kitchen-top"><strong>Dakshin Tiffin</strong><span>1.1 km</span></div>
+                              <small>South Indian · 20 min</small>
+                              <div class="ph-k-tags"><span>Light</span><span>Breakfast</span></div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="ph-bottom-nav" aria-hidden="true">
+                          <span>⌂ Discover</span><span class="on">◈ Cuisines</span><span>◎ Moods</span><span>□ Cart</span>
+                        </div>
+                      </div>
+
+                      <!-- Screen 6: Food Details -->
+                      <div class="ph-screen" data-ph-screen="5" aria-hidden="true">
+                        <div class="ph-detail-hero">
+                          <img src="assets/punjabi-hub/butter-chicken.jpg" alt="Butter Chicken closeup" loading="lazy">
+                          <span class="ph-back-pill" aria-hidden="true">←</span>
+                        </div>
+                        <div class="ph-detail-body">
+                          <div class="ph-detail-row">
+                            <span class="ph-diet"><i class="nveg"></i> Punjabi Classic</span>
+                            <span class="ph-spice">Spice · ●●○</span>
+                          </div>
+                          <h4>Butter Chicken</h4>
+                          <p class="ph-detail-desc">Slow-simmered tomato-butter gravy finished with cream and kasuri methi. Pairs well with crisp garlic naan.</p>
+                          <div class="ph-pair-box">
+                            <img src="assets/punjabi-hub/naan-kulcha.jpg" alt="Garlic naan pairing" loading="lazy">
+                            <div><strong>Best paired with</strong><small>Garlic Naan · +₹60</small></div>
+                          </div>
+                          <div class="ph-detail-cta">
+                            <span>Add to Cart</span>
+                            <strong>₹260</strong>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Screen 7: Cart & Ordering -->
+                      <div class="ph-screen" data-ph-screen="6" aria-hidden="true">
+                        <div class="ph-sub-head">
+                          <span class="ph-kicker-red">Your Order</span>
+                          <h4>Cart Summary</h4>
+                        </div>
+                        <div class="ph-cart-list">
+                          <div class="ph-cart-row">
+                            <div><i class="nveg"></i> <strong>Butter Chicken</strong><small>₹260</small></div>
+                            <span class="ph-qty">− <b>1</b> +</span>
+                          </div>
+                          <div class="ph-cart-row">
+                            <div><i class="veg"></i> <strong>Amritsari Kulcha</strong><small>₹140</small></div>
+                            <span class="ph-qty">− <b>2</b> +</span>
+                          </div>
+                          <div class="ph-cart-row">
+                            <div><i class="veg"></i> <strong>Pani Puri</strong><small>₹80</small></div>
+                            <span class="ph-qty">− <b>1</b> +</span>
+                          </div>
+                        </div>
+                        <div class="ph-bill">
+                          <div><span>Item total</span><span>₹620</span></div>
+                          <div><span>Delivery fee</span><span>₹30</span></div>
+                          <div class="ph-bill-total"><strong>To pay</strong><strong>₹650</strong></div>
+                        </div>
+                        <div class="ph-order-note">Concept order flow · No live payment connected</div>
+                        <div class="ph-detail-cta ph-cta-green">
+                          <span>Proceed to Order</span>
+                          <strong>₹650 →</strong>
+                        </div>
+                        <div class="ph-bottom-nav" aria-hidden="true">
+                          <span>⌂ Discover</span><span>◈ Cuisines</span><span>◎ Moods</span><span class="on">□ Cart</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="ph-progress-track" aria-hidden="true">
+                      <span class="ph-progress-bar" id="ph-progress-bar"></span>
+                    </div>
+                    <div class="ph-home-bar" aria-hidden="true"></div>
+                  </div>
+                </div>
+
+                <!-- Interactive screen caption & controls -->
+                <div class="ph-controls">
+                  <div class="ph-step-caption">
+                    <span id="ph-step-meta">01 / 07 · Entry</span>
+                    <strong id="ph-step-title">Home &amp; Discovery</strong>
+                  </div>
+                  <div class="ph-ctrl-bar">
+                    <button type="button" class="ph-ctrl-btn" id="ph-prev" aria-label="Previous app screen">←</button>
+                    <div class="ph-dots" role="tablist" aria-label="Select Punjabi Hub screen">
+                      <button type="button" class="ph-dot is-active" data-ph-go="0" role="tab" aria-selected="true" aria-label="Home and Discovery"></button>
+                      <button type="button" class="ph-dot" data-ph-go="1" role="tab" aria-selected="false" aria-label="Cuisine Selection"></button>
+                      <button type="button" class="ph-dot" data-ph-go="2" role="tab" aria-selected="false" aria-label="Mood-Based Discovery"></button>
+                      <button type="button" class="ph-dot" data-ph-go="3" role="tab" aria-selected="false" aria-label="Categories and Menus"></button>
+                      <button type="button" class="ph-dot" data-ph-go="4" role="tab" aria-selected="false" aria-label="Kitchen Listing"></button>
+                      <button type="button" class="ph-dot" data-ph-go="5" role="tab" aria-selected="false" aria-label="Food Details"></button>
+                      <button type="button" class="ph-dot" data-ph-go="6" role="tab" aria-selected="false" aria-label="Cart and Ordering"></button>
+                    </div>
+                    <button type="button" class="ph-ctrl-btn" id="ph-next" aria-label="Next app screen">→</button>
+                    <button type="button" class="ph-ctrl-btn ph-play-btn" id="ph-toggle" aria-pressed="false">Pause</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-copy">
+              <p class="work-kicker">Personal Project · Mobile App Concept &amp; UX Study</p>
+              <h3>Punjabi Hub</h3>
+              <p>
+                A focused Indian food-discovery concept combining <strong>regional cuisines</strong> (Punjabi, North Indian, South Indian, Western, Countryside) with <strong>mood-based cravings</strong> (comforting, spicy, light, festive, homestyle)—so users reach the right dish without scrolling through unrelated menus.
+              </p>
+
+              <!-- Brand Palette Swatches from Colour palette.pdf -->
+              <div class="ph-palette-strip" aria-label="Punjabi Hub supplied brand palette">
+                <span class="ph-sw" style="--c:#FEF3C7" title="Warm Cream #FEF3C7"></span>
+                <span class="ph-sw" style="--c:#F97316" title="Saffron Orange #F97316"></span>
+                <span class="ph-sw" style="--c:#BA1B1B" title="Crimson Red #BA1B1B"></span>
+                <span class="ph-sw" style="--c:#137A32" title="Emerald Green #137A32"></span>
+                <span class="ph-sw" style="--c:#1A1714" title="Deep Charcoal #1A1714"></span>
+                <span class="ph-sw-label">Supplied brand palette</span>
+              </div>
+
+              <!-- Concise UX Study Breakdown (Hypotheses, no fake metrics) -->
+              <div class="ph-ux-summary">
+                <div>
+                  <strong>Problem</strong>
+                  <p>General delivery feeds emphasize restaurant brands over what someone feels like eating.</p>
+                </div>
+                <div>
+                  <strong>Primary Flow</strong>
+                  <p>Discover → Cuisine or Mood → Menu → Kitchen → Details → Cart.</p>
+                </div>
+                <div>
+                  <strong>Evidence Note</strong>
+                  <p>Discovery logic is framed as design hypotheses—no user testing or metrics claimed yet.</p>
+                </div>
+              </div>
+
+              <ul class="work-chips" aria-label="Focus areas">
+                <li>Mobile UX</li>
+                <li>Mood Discovery</li>
+                <li>Information Architecture</li>
+                <li>Interactive Prototype</li>
+              </ul>
+              <div>
+                <button type="button" class="btn btn-ghost btn-small" data-open-case="punjabi-hub">
+                  Read Full UX Study <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Sub-section: Developer Roots (early software & web projects) -->
+        <div class="dev-roots-wrap" id="dev-roots">
+          <header class="dev-roots-head reveal">
+            <p class="eyebrow">03b — Developer Roots</p>
+            <h3>Before Figma, I built with <em>code</em>.</h3>
+            <p>Earlier academic and internship projects that shaped how I think about structure, states, and frontend feasibility.</p>
+          </header>
+
+          <div class="dev-grid">
+            <article class="dev-card reveal" data-tilt="5">
+              <div class="dev-media">
+                <img src="assets/dev/complaint-system.jpg" alt="Illustration of a complaint tracking interface on a monitor" width="720" height="720" loading="lazy" decoding="async">
+              </div>
+              <div class="dev-body">
+                <span class="dev-meta">East Coast Railway · 2024</span>
+                <h4>Complaint Management System</h4>
+                <p>A web system for employee grievance handling, built during my IT department internship.</p>
+              </div>
+            </article>
+
+            <article class="dev-card reveal" data-tilt="5">
+              <div class="dev-media">
+                <img src="assets/dev/fitflex.jpg" alt="Illustration of a laptop showing a fitness dashboard with workout gear" width="720" height="720" loading="lazy" decoding="async">
+              </div>
+              <div class="dev-body">
+                <span class="dev-meta">Web Project</span>
+                <h4>FitFlex</h4>
+                <p>A fitness tracking platform with personalized goals and structured workout plans.</p>
+              </div>
+            </article>
+
+            <article class="dev-card reveal" data-tilt="5">
+              <div class="dev-media">
+                <img src="assets/dev/doctor-search.jpg" alt="Illustration of a doctor search interface on a computer screen" width="720" height="720" loading="lazy" decoding="async">
+              </div>
+              <div class="dev-body">
+                <span class="dev-meta">OCAC Training · 2023</span>
+                <h4>Doctor Searching System</h4>
+                <p>Simplifies finding healthcare professionals using HTML, CSS, JS, Java Servlets, and Oracle DB.</p>
+              </div>
+            </article>
+
+            <article class="dev-card reveal" data-tilt="5">
+              <div class="dev-media">
+                <img src="assets/dev/gadget-dekhloji.jpg" alt="Illustration of a laptop showing an electronics store with smartphones" width="720" height="720" loading="lazy" decoding="async">
+              </div>
+              <div class="dev-body">
+                <span class="dev-meta">Frontend UI</span>
+                <h4>Gadget DekhloJi</h4>
+                <p>An electronic device information webpage focused on clear interfaces and interactivity.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Extensible future case-study slot -->
+        <div class="future-slot reveal">
+          <div>
+            <strong>More independent case studies coming soon.</strong>
+            <span>Built on a modular data structure in <code>js/projects-data.js</code> so new projects plug in cleanly as they finish.</span>
+          </div>
+          <a class="btn btn-ghost btn-small" href="#contact">Ask for a walkthrough</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="horizon-rule" aria-hidden="true"></div>
+
+    <!-- ============ 5. HOW I WORK ============ -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">04 — Process</p>
+          <h2 class="reveal">Five calm steps, one <em>continuous</em> loop.</h2>
+        </header>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <span class="step-idx">01</span>
+            <h3>Understand</h3>
+            <p>Clarify the user need, business context, and constraints before opening Figma.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-idx">02</span>
+            <h3>Structure</h3>
+            <p>Map user flows, edge cases, and information hierarchy so the product holds together.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-idx">03</span>
+            <h3>Craft</h3>
+            <p>Move from wireframes to crisp UI, reusable components, and interactive prototypes.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-idx">04</span>
+            <h3>Collaborate</h3>
+            <p>Deliver clear specs and states shaped by frontend knowledge, reviewing alongside QA.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-idx">05</span>
+            <h3>Refine</h3>
+            <p>Gather feedback from real usage and stakeholders to improve the next iteration.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="horizon-rule" aria-hidden="true"></div>
+
+    <!-- ============ 6. SKILLS & TOOLBOX ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">05 — Skills &amp; Craft</p>
+          <h2 class="reveal">What I bring to a <em>product</em> team.</h2>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Product &amp; UX Design</h3>
+            <ul class="skill-tags">
+              <li>User Flows</li>
+              <li>Wireframing</li>
+              <li>UX Design</li>
+              <li>UI Design</li>
+              <li>Interactive Prototyping</li>
+              <li>Design Systems</li>
+              <li>Developer Handoff</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Figma &amp; Design Tools</h3>
+            <ul class="skill-tags">
+              <li>Figma</li>
+              <li>Framer</li>
+              <li>Auto Layout</li>
+              <li>Components</li>
+              <li>Variants</li>
+              <li>Design Tokens</li>
+              <li>Prototyping</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Technical Knowledge</h3>
+            <ul class="skill-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Basic SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Professional Skills</h3>
+            <ul class="skill-tags">
+              <li>Design Leadership</li>
+              <li>Team Mentoring</li>
+              <li>Design Reviews</li>
+              <li>Documentation</li>
+              <li>Collaboration</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>AI-Assisted Design</h3>
+            <ul class="skill-tags">
+              <li>Insight Synthesis</li>
+              <li>Report Analysis</li>
+              <li>Design Ideation</li>
+              <li>Rapid Prototyping</li>
+              <li>Prompt Engineering</li>
+              <li>Requirement Analysis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="horizon-rule" aria-hidden="true"></div>
+
+    <!-- ============ 7. CONTACT ============ -->
+    <section class="section section-alt contact-section" id="contact">
+      <img class="section-photo-bg section-photo-sand" src="assets/golden-sand.jpg" alt="" aria-hidden="true" width="1400" height="933" loading="lazy" decoding="async">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <p class="eyebrow reveal">06 — Contact</p>
+        <h2 class="contact-title reveal">Let's build something <em>clear</em> and lasting.</h2>
+        <p class="contact-sub reveal">
+          Open to thoughtful conversations around product design, design systems, and meaningful digital experiences.
+        </p>
+
+        <div class="email-bar reveal">
+          <a class="email-link" id="email-link" href="mailto:subhamsenapati2003@gmail.com">subhamsenapati2003@gmail.com</a>
+          <button type="button" class="btn btn-primary btn-small" id="copy-email" data-cursor="Copy">Copy email</button>
+        </div>
+
+        <ul class="social-links reveal">
+          <li><a href="tel:+916370465802">+91 63704 65802</a></li>
+          <li><a href="assets/resume/Subham_Kumar_Senapati_Resume.pdf" download="Subham_Kumar_Senapati_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↓</a></li>
+          <li><a href="https://www.linkedin.com/in/subham-kumar-senapati-684994261/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/subham-jeet" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Subham Kumar Senapati</p>
+      <p class="footer-coords">Puri Coast · Bhubaneswar, Odisha · 19.81° N, 85.83° E</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <div class="container footer-credits">
+      <span>Photography via Unsplash (free license) — Coast &amp; heritage: Richard Pasquarella · Ashish Kumar Senapati · Jan Kopřiva · Punjabi Hub concept dishes: Raman · Rupa venketa vardhan · Frederick Shaw · Paul · Gayatri Malhotra · Pop &amp; Zebra</span>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING QUICK NAV PILL ============ -->
+  <nav class="quick-nav" id="quick-nav" aria-label="Quick section navigation" aria-hidden="true">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <a href="#top" class="quick-nav-top" aria-label="Back to top">↑</a>
+  </nav>
+
+  <!-- ============ DESKTOP CONTEXT CURSOR ============ -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-pill" id="cursor-pill" aria-hidden="true"></div>
+
+  <!-- ============ CASE STUDY DRAWER ============ -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-top">
+      <span class="eyebrow" style="margin: 0;" id="drawer-category">Case Study</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close case study drawer">×</button>
+    </div>
+    <div class="drawer-body" id="drawer-body">
+      <h3 id="drawer-title">Project Title</h3>
+    </div>
+  </aside>
+
+  <script src="js/projects-data.js?v=3"></script>
+  <script src="js/coast-canvas.js?v=3"></script>
+  <script src="js/punjabi-showcase.js?v=3"></script>
+  <script src="js/app.js?v=3"></script>
+  <script src="js/motion.js?v=3"></script>
+</body>
+</html>
